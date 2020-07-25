@@ -1,2 +1,2 @@
 Articles Tree
-* Customize VSCode
+* [[Customize VSCode]]
