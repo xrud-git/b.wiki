@@ -27,7 +27,7 @@ _newLine
 **_text**  
 <u>_text</u>  
 *_text*  
-\_text<sup>\_superscript</sup><sub>\_subscript</sub>  
+\_text<sup>\_"superscript"</sup><sub>\_"subscript"</sub>  
 
 _text <sup><span title="_text">[_name]</span></sup>
 
