@@ -5,6 +5,8 @@ To download a copy of this wiki, you'll need a git client, for example [GitHub D
 
 # Pages tree
 
-* [[Markdown]]
 * [[Customize VSCode]]
-* [[Wikitext]]
+
+* Languages on GitHub
+	* [[Markdown]]
+	* [[Wikitext]]
