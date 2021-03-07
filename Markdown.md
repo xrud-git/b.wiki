@@ -36,9 +36,11 @@ _newLine
 *_text*  
 \_text<sup>\_"superscript"</sup><sub>\_"subscript"</sub>  
 
-_text <sup><span title="_text">[_name]</span></sup>
+_text <sup><span
+	 title="_text">[_name]</span></sup>
 
-_text<sup title="_text" style="color:dodgerBlue;"><b>[i]</b></sup>		//github doesn't allow colors
+_text<sup
+	 title="_text" style="color:dodgerBlue;"><b>[i]</b></sup>		//github doesn't allow colors
 
 <!--_textOfTheComment>>-->
 [comment]: _wordOfTheComment
