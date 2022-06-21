@@ -1,7 +1,8 @@
 # [[Home]]
 
-* [[Customize VSCode]]
+* [[Customize VS Code]]
 
-* Languages on GitHub
+* Languages on GitHub Wikis
+
 	* [[Markdown]]
 	* [[Wikitext]]
